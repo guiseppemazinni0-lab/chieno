@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Haazik Pro Website</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #0f172a, #020617);
+            color: white;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        /* ANIMATION */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: rgba(0,0,0,0.7);
+            padding: 15px;
+            display: flex;
+            justify-content: space-around;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            animation: fadeIn 1s ease;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #22c55e;
+            transform: scale(1.1);
+        }
+
+        h1 {
+            margin-top: 30px;
+            animation: fadeIn 1s ease;
+        }
+
+        p {
+            animation: fadeIn 1.2s ease;
+        }
+
+        /* IMAGE */
+        img {
+            width: 260px;
+            border-radius: 15px;
+            border: 3px solid white;
+            margin-top: 20px;
+            transition: 0.3s;
+            animation: fadeIn 1.4s ease;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        /* BOX */
+        .box {
+            background-color: #1e293b;
+            padding: 25px;
+            margin: 25px;
+            border-radius: 15px;
+            transition: 0.3s;
+            animation: fadeIn 1s ease forwards;
+        }
+
+        .box:hover {
+            box-shadow: 0 0 25px #22c55e;
+            transform: scale(1.03);
+        }
+
+        /* VIDEO CARDS */
+        .videos {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 10px;
+            border-radius: 10px;
+            width: 200px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 15px #22c55e;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            border: none;
+        }
+
+        /* BUTTON */
+        button {
+            background-color: #22c55e;
+            color: black;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: 0.2s;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            background-color: #16a34a;
+        }
+
+        button:active {
+            transform: scale(0.9);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#videos">Videos</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- HOME -->
+    <h1 id="home">👋 Hello, this side Haazik</h1>
+    <p>I am learning web development 🚀</p>
+
+    <img src="./pic.png" alt="My Photo" width="200">
+
+    <!-- ABOUT -->
+    <div class="box" id="about">
+        <h2>🎯 My Goal</h2>
+        <p>Become successful and achieve big things 💪</p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="box" id="skills">
+        <h2>🔥 My Skills</h2>
+        <p>🏏 Cricket | 📘 Physics | 💻 Coding</p>
+    </div>
+
+    <!-- VIDEOS -->
+    <div class="box" id="videos">
+        <h2>🎬 My Videos</h2>
+
+        <div class="videos">
+            <div class="card">
+               <img src="./pic.png" alt="My Photo" width="200">
+                <p>Video 1</p>
+            </div>
+
+            <div class="card">
+              <img src="./pic.png" alt="My Photo" width="200">
+                <p>Video 2</p>
+            </div>
+
+            <div class="card">
+                <img src="./pic.png" alt="My Photo" width="200">
+                <p>Video 3</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="box" id="contact">
+        <h2>📩 Contact Me</h2>
+        <p>Email: haazik@example.com</p>
+    </div>
+
+    <br>
+
+    <!-- BUTTON -->
+    <button onclick="showMessage()">Click Me</button>
+
+    <script>
+        function showMessage() {
+            alert("🔥 Welcome to Haazik's Animated Website!");
+        }
+    </script>
+
+</body>
+</html>
